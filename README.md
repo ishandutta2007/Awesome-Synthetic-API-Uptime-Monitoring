@@ -1,133 +1,185 @@
-# Awesome-Synthetic-API-Uptime-Monitoring
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Synthetic API & Uptime Monitoring Banner" width="100%" />
+</p>
 
-## Top Tax Credit & Incentive Management Tools Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/Synthetic%20Monitoring-API%20%26%20Uptime-00b4d8?style=flat-square" alt="Synthetic Monitoring" />
+  <img src="https://img.shields.io/badge/Observability-SRE%20%26%20DevOps-10b981?style=flat-square" alt="Observability" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on R&D Tax Credit Calculation, Work Opportunity Tax Credits (WOTC), Payroll & Hiring Incentives, Engineering Time Attribution & Audit Documentation*  
-**Last updated: December 2026**
+# 🚀 Awesome Synthetic API & Uptime Monitoring
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Tax Credit & Incentive Management**. These tools identify eligible R&D activities, Work Opportunity Tax Credits (WOTC), location/hiring incentives, and green energy credits by aggregating payroll wages, engineering Git/Jira time logs, contractor expenses, and audit-ready substantiation packets.
+> **Curated List of Top Synthetic API Monitoring SaaS Platforms & Open-Source GitHub Projects**  
+> *Focused on Synthetic API Checks, Endpoint Uptime Monitoring, Multi-Step HTTP Assertions, SSL/DNS Probing, SLA Latency Tracking & Public Status Pages*  
+> **Last updated: December 2026**
 
-**Examples** include ADP SmartCompliance for Tax Credits, Clarus R+D, MainStreet, Boast.ai, TaxTaker, Gusto R&D, Walton Management, Equifax Tax Credits, Experian Employer Services, and Rockerbox (the category leaders).
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Synthetic API & Uptime Monitoring**. These tools continuously probe REST, GraphQL, and gRPC APIs, validate JSON schemas and SLA latency thresholds, monitor SSL certificate expirations and DNS records, execute multi-step synthetic transactions, and publish real-time incident status pages.
 
-**Open-source emphasis**: Dedicated open-source tax credit engines are rare due to jurisdiction-specific statutory filing rules, so this section is heavily expanded with every major active open-source project for R&D engineering time/commit attribution, payroll & expense data sources, legislation-as-code tax modeling, project time tracking, and audit document assembly — ideal for CFOs, R&D engineering leads, tax technologists, and startup founders building transparent tax credit workflows.
+**Category Leaders**: Datadog Synthetic Monitoring, Checkly, Pingdom, UptimeRobot, Better Stack Uptime, Catchpoint, Cisco ThousandEyes, New Relic Synthetics, Dynatrace Synthetics, and Ghost Inspector.
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+**Open-Source Emphasis**: Expanded with major active projects for self-hosted uptime monitors, Monitoring-as-Code synthetic runners, Prometheus blackbox exporters, declarative API testing/assertion tools, and open-source status page engines — ideal for SREs, DevOps engineers, backend developers, and platform teams.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-## SaaS/Hosted Platforms
+---
 
-- **[ADP SmartCompliance for Tax Credits](https://adp.com)**  
-  Enterprise tax credit and incentive management suite screening new hires for WOTC, tracking location-based hiring credits, and integrating directly with payroll.
+## 📑 Table of Contents
+- [🌐 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#%EF%B8%8F-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#%EF%B8%8F-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
+- [📈 Star History](#-star-history)
+- [⚠️ Disclaimer](#%EF%B8%8F-disclaimer)
 
-- **[Clarus R+D](https://clarusrd.com)**  
-  Cloud R&D tax credit software guiding startups and SMBs through project qualification, wage allocation, and IRS Form 6765 audit documentation.
+---
 
-- **[MainStreet](https://mainstreet.com)**  
-  Automated tax credit and startup savings platform scanning payroll and accounting data to claim R&D tax credits, hiring incentives, and government grants.
+## 🌐 Sector Overview & Market Dynamics
 
-- **[Boast.ai](https://boast.ai)**  
-  AI-powered R&D tax credit and innovation funding platform integrating with GitHub, Jira, and payroll systems to automate SR&ED and R&D claims.
+The global synthetic monitoring market is estimated at **$1.5 billion to $4.47 billion in 2026** (growing at an **11%–16.5% CAGR**), driven by microservices adoption, cloud-native APIs, and AI-assisted observability. Structurally, the sector is **moderately fragmented** at the entry and point-solution level—with dozens of specialized uptime and API-checking SaaS/open-source tools—while **increasingly concentrated at the enterprise tier** among unified observability giants (Datadog, Dynatrace, Cisco, New Relic).
 
-- **[TaxTaker](https://taxtaker.com)**  
-  Tech-enabled R&D tax credit and startup incentive platform streamlining engineering time surveys, expense categorization, and audit-ready studies.
+---
 
-- **[Gusto (R&D Tax Credits)](https://gusto.com)**  
-  Integrated R&D tax credit service within Gusto payroll calculating qualified research expenses (QREs) and payroll tax offsets for growing companies.
+## ☁️ SaaS / Hosted Platforms
 
-- **[Walton Management Services](https://waltonmgt.com)**  
-  Specialized tax credit and economic incentive management firm administering WOTC screening, enterprise zone credits, and employment incentives.
+*Sorted by Company Size (Market Cap / Valuation / ARR) descending.*
 
-- **[Equifax Workforce Solutions (Tax Credits & Incentives)](https://equifax.com)**  
-  Automated WOTC screening and tax credit administration platform integrated into applicant tracking and onboarding workflows.
+| Platform | Description | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Cisco ThousandEyes](https://thousandeyes.com)** | Network and digital experience intelligence platform providing synthetic API tests correlated with hop-by-hop internet path visualization. | ~$240B Market Cap (Cisco Systems; $63.3B FY26 rev, ~$1.1B Observability) | Annual unit-based subscription (quote-based; ~$1,000+/mo est.) | 15-day free trial (no credit card required) |
+| **[Datadog Synthetic Monitoring](https://datadoghq.com)** | Cloud synthetic testing suite executing global multi-step API, HTTP, SSL, DNS, and browser checks with waterfall traces and backend APM correlation. | ~$69B Market Cap ($4.5B+ ARR) | $5.00 / 10,000 API test runs/mo (annual) | 14-day free trial (full platform access) |
+| **[Dynatrace Synthetic Monitoring](https://dynatrace.com)** | AI-assisted synthetic monitoring solution executing multi-request HTTP/API workflows from global public and private locations with Davis AI root-cause analysis. | ~$11.5B Enterprise Value ($2.02B FY26 revenue) | $0.001/HTTP request ($1.00 / 1,000 requests) | 15-day free trial (full platform access; 30 days via cloud marketplaces) |
+| **[New Relic Synthetics](https://newrelic.com)** | Scripted synthetic API and browser monitoring platform validating REST/GraphQL endpoints, authentication flows, and global response times. | $6.5B Acquisition Valuation ($1B+ ARR) | $0.005/additional check (Standard/Pro tiers) | Forever free tier: 500 non-ping checks/mo, unlimited simple pings, 100 GB ingest |
+| **[Catchpoint](https://catchpoint.com)** | Enterprise Internet Performance Monitoring (IPM) platform running synthetic API, DNS, BGP, and endpoint checks from global backbone and last-mile nodes. | $250M+ Acquisition Valuation (~$25M–$60M+ ARR) | ~$10,000+/yr (annual point-based contract) | 14-day sales-provisioned free trial |
+| **[Checkly](https://checklyhq.com)** | Monitoring-as-Code platform built on Playwright and Node.js running scheduled synthetic API and browser checks globally with Terraform/CLI workflows. | ~$80M–$250M Est. Valuation ($32M raised; ~$1M–$7M ARR) | $24/mo (Starter, billed annually) | Forever free Hobby tier: 1 user, ~10k API & 1.5k browser runs/mo, 7-day raw retention |
+| **[Better Stack Uptime](https://betterstack.com)** | Modern uptime monitoring, incident management, on-call scheduling, and branded status page platform with multi-location API assertions. | ~$50M–$100M Est. Valuation ($29M raised; ~$3M–$4M+ ARR) | $29/mo (billed annually) | Forever free tier: 10 monitors, 3-min interval, 1 status page, email/Slack alerts |
+| **[Pingdom (by SolarWinds)](https://pingdom.com)** | Established website and API uptime monitoring service offering global probe locations, synthetic transaction checks, root-cause diagnostics, and alerting. | ~$21M Est. ARR (SolarWinds subsidiary) | $16.50/mo (annual) or $18/mo (10 uptime checks, 1 advanced check) | 14-day free trial (full Synthetic & RUM access) |
+| **[UptimeRobot](https://uptimerobot.com)** | Popular cloud uptime monitoring service supporting HTTP(s), keyword, ping, port, cron/heartbeat, and SSL expiration checks with public status pages. | ~$10M Est. ARR (Bootstrapped / acquired by itrinity) | $9/mo (Solo, billed annually; 10 monitors, 60s interval) | Forever free tier: 50 monitors, 5-min check interval, 1 status page |
+| **[Ghost Inspector](https://ghostinspector.com)** | Automated synthetic monitoring and testing platform supporting scheduled API assertions, browser checks, and instant webhook/Slack alerting. | Micro-SaaS (Acquired by SureSwift Capital) | $109/mo (annual) or $125/mo | 14-day free trial (full access, no credit card required) |
 
-- **[Experian Employer Services (Tax Credits)](https://experian.com)**  
-  Workforce tax credit and incentive platform automating WOTC eligibility screening, state hiring credits, and compliance reporting.
+---
 
-- **[Rockerbox](https://rockerbox.tech)**  
-  Tax credit technology and consulting platform specializing in WOTC automation, employee retention credits, and multi-state hiring incentives.
+## 🛠️ Open-Source GitHub Projects
 
+*Sorted by GitHub Stars descending.*
 
-## Open-Source GitHub Projects
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Visual workflow automation platform for building multi-step synthetic API health workflows with custom OAuth token refresh, payload parsing, and escalation alerts.
 
-- **[Frappe HR (ERPNext Payroll & Expense Management)](https://github.com)**  
-  Comprehensive open-source HR and payroll platform storing employee W-2/gross wages, departmental cost centers, and contractor expenses required for QRE calculations.
+- **[Playwright](https://github.com/microsoft/playwright)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/playwright?style=social&color=white)](https://github.com/microsoft/playwright/stargazers)  
+  Programmable TypeScript/Python/Java/.NET framework with `APIRequestContext` for multi-step synthetic API and browser workflows with tracing and retries.
 
-- **[Odoo (Accounting, Payroll & Project Timesheets)](https://github.com)**  
-  Modular open-source ERP connecting employee salaries, R&D project timesheets, vendor/contractor bills, and analytical accounting ledgers.
+- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
+  Leading self-hosted, easy-to-use monitoring tool for HTTP(s) APIs, JSON queries, TCP, Ping, DNS, Docker containers, and status pages with 90+ notification integrations.
 
-- **[Kimai](https://github.com)**  
-  Leading open-source web-based time-tracking platform enabling R&D engineers and researchers to log project-specific hours with audit-ready tags and REST APIs.
+- **[Bruno](https://github.com/usebruno/bruno)** [![GitHub stars](https://img.shields.io/github/stars/usebruno/bruno?style=social&color=white)](https://github.com/usebruno/bruno/stargazers)  
+  Fast, Git-friendly open-source API client and CLI runner (`bru run`) ideal for running version-controlled API health collections in synthetic cron jobs.
 
-- **[Solidtime](https://github.com)**  
-  Modern open-source time tracker built with Laravel and Vue/TypeScript for allocating engineering hours across qualifying R&D projects and cost centers.
+- **[Grafana k6](https://github.com/grafana/k6)** [![GitHub stars](https://img.shields.io/github/stars/grafana/k6?style=social&color=white)](https://github.com/grafana/k6/stargazers)  
+  Modern open-source load and synthetic API testing tool using JavaScript/TypeScript to run scheduled multi-step HTTP, GraphQL, WebSocket, and gRPC checks.
 
-- **[Wakapi (WakaTime Compatible Server)](https://github.com)**  
-  Self-hosted open-source coding activity tracker that automatically logs developer hours across repositories, branches, and languages for R&D time substantiation.
+- **[Locust](https://github.com/locustio/locust)** [![GitHub stars](https://img.shields.io/github/stars/locustio/locust?style=social&color=white)](https://github.com/locustio/locust/stargazers)  
+  Scalable Python-based load and synthetic API testing framework allowing developers to define user behavior and API assertions in plain Python code.
 
-- **[GitStats / Hercules (Git Repository Analytics)](https://github.com)**  
-  Open-source Git history analysis engine extracting per-author commit activity, code churn, and repository timelines to substantiate R&D engineering efforts.
+- **[Hurl](https://github.com/Orange-OpenSource/hurl)** [![GitHub stars](https://img.shields.io/github/stars/Orange-OpenSource/hurl?style=social&color=white)](https://github.com/Orange-OpenSource/hurl/stargazers)  
+  Lightning-fast open-source CLI tool written in Rust that executes chained HTTP requests defined in plain text with rich JSONPath, XPath, and header assertions.
 
-- **[Plane](https://github.com)**  
-  Modern open-source issue and project tracking platform used to tag technical uncertainties, R&D epics, and engineering sprints for contemporaneous audit trails.
+- **[Upptime](https://github.com/upptime/upptime)** [![GitHub stars](https://img.shields.io/github/stars/upptime/upptime?style=social&color=white)](https://github.com/upptime/upptime/stargazers)  
+  Zero-server open-source uptime monitor and status page powered entirely by GitHub Actions, Issues, and GitHub Pages for automated API checks.
 
-- **[OpenProject](https://github.com)**  
-  Enterprise open-source project management suite uniting R&D work packages, technical specifications, time logs, and project cost budgets.
+- **[Cachet](https://github.com/cachethq/cachet)** [![GitHub stars](https://img.shields.io/github/stars/cachethq/cachet?style=social&color=white)](https://github.com/cachethq/cachet/stargazers)  
+  Popular open-source status page system with a rich JSON API for automating incident updates and displaying real-time API component health.
 
-- **[PolicyEngine (PolicyEngine US / UK)](https://github.com)**  
-  Open-source tax and benefit microsimulation framework modeling statutory tax rules and credits in Python for transparent tax calculation and policy analysis.
+- **[Gatus](https://github.com/TwiN/gatus)** [![GitHub stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
+  Developer-oriented open-source health dashboard monitoring APIs and services via YAML-defined HTTP, GraphQL, ICMP, TCP, and DNS assertions with built-in alerting.
 
-- **[OpenFisca](https://github.com)**  
-  Open-source legislation-as-code engine enabling developers and economists to model national tax credits, R&D incentives, and statutory thresholds programmatically.
+- **[Keep](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+  Open-source AIOps and alert management hub deduplicating and routing synthetic uptime alerts across Slack, PagerDuty, and Opsgenie.
 
-- **[Tax-Calculator (PSLmodels)](https://github.com)**  
-  Open-source US federal tax microsimulation model maintained by the Policy Simulation Library for analyzing corporate/individual tax liabilities and credit offsets.
+- **[Checkmate](https://github.com/bluewave-labs/Checkmate)** [![GitHub stars](https://img.shields.io/github/stars/bluewave-labs/Checkmate?style=social&color=white)](https://github.com/bluewave-labs/Checkmate/stargazers)  
+  Open-source, self-hosted infrastructure and API uptime monitoring platform featuring a clean real-time UI, SSL tracking, Docker monitoring, and multi-channel alerts.
 
-- **[Akaunting](https://github.com)**  
-  Free, open-source accounting platform supporting tagged expense categories, vendor/contractor tracking, and financial reporting for R&D supply and cloud costs.
+- **[Healthchecks](https://github.com/healthchecks/healthchecks)** [![GitHub stars](https://img.shields.io/github/stars/healthchecks/healthchecks?style=social&color=white)](https://github.com/healthchecks/healthchecks/stargazers)  
+  Open-source cron job and background service monitoring platform ("dead man's switch") that alerts immediately when scheduled API workers fail to ping in.
 
-- **[Bigcapital](https://github.com)**  
-  Modern open-source double-entry accounting system offering granular ledger accounts to isolate qualifying R&D wages, cloud compute, and supply expenses.
+- **[OneUptime](https://github.com/OneUptime/oneuptime)** [![GitHub stars](https://img.shields.io/github/stars/OneUptime/oneuptime?style=social&color=white)](https://github.com/OneUptime/oneuptime/stargazers)  
+  Complete open-source observability and reliability suite combining synthetic API monitors, public status pages, incident management, and on-call rotations.
 
-- **[Beancount](https://github.com)**  
-  Programmatic plain-text double-entry accounting system ideal for tagging qualifying R&D expenses and scripting deterministic tax credit allocation schedules.
+- **[Newman (Postman CLI Runner)](https://github.com/postmanlabs/newman)** [![GitHub stars](https://img.shields.io/github/stars/postmanlabs/newman?style=social&color=white)](https://github.com/postmanlabs/newman/stargazers)  
+  Open-source command-line collection runner enabling teams to execute scheduled multi-step Postman API test suites as synthetic uptime checks.
 
-- **[Formbricks](https://github.com)**  
-  Open-source survey and structured intake platform adaptable for quarterly R&D engineering time-allocation questionnaires and new-hire WOTC screening forms.
+- **[Prometheus Blackbox Exporter](https://github.com/prometheus/blackbox_exporter)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white)](https://github.com/prometheus/blackbox_exporter/stargazers)  
+  Official CNCF Prometheus exporter enabling continuous synthetic probing of endpoints over HTTP, HTTPS, DNS, TCP, ICMP, and gRPC for latency and TLS expiry metrics.
 
-- **[DocuSeal](https://github.com)**  
-  Open-source document signing and fillable PDF platform for capturing employee/contractor attestations, WOTC screening forms (Form 8850), and R&D interview sign-offs.
+- **[Kener](https://github.com/rajnandan1/kener)** [![GitHub stars](https://img.shields.io/github/stars/rajnandan1/kener?style=social&color=white)](https://github.com/rajnandan1/kener/stargazers)  
+  Modern, lightweight open-source status page and API uptime monitoring system built with SvelteKit and Node.js featuring cron-based checks and incident tracking.
 
-- **[pypdf](https://github.com)**  
-  Foundational open-source Python library for programmatically populating official AcroForm tax credit schedules (such as IRS Form 6765, Form 8850, and Form 5884).
+- **[Dredd](https://github.com/apiaryio/dredd)** [![GitHub stars](https://img.shields.io/github/stars/apiaryio/dredd?style=social&color=white)](https://github.com/apiaryio/dredd/stargazers)  
+  Continuous open-source API contract testing tool validating live API responses against OpenAPI/Swagger specifications.
 
-- **[Paperless-ngx](https://github.com)**  
-  Self-hosted open-source document management system with OCR for archiving technical design docs, contractor invoices, payroll registers, and audit defense binders.
+- **[cState](https://github.com/cstate/cstate)** [![GitHub stars](https://img.shields.io/github/stars/cstate/cstate?style=social&color=white)](https://github.com/cstate/cstate/stargazers)  
+  Ultra-fast, static open-source status page generator built on Hugo for resilient, dependency-free incident communication during API outages.
 
-- **[WeasyPrint](https://github.com)**  
-  Open-source HTML/CSS-to-PDF rendering engine widely used to compile clean, structured R&D tax credit technical narratives and QRE calculation reports.
+- **[phpServerMonitor](https://github.com/phpservermon/phpservermon)** [![GitHub stars](https://img.shields.io/github/stars/phpservermon/phpservermon?style=social&color=white)](https://github.com/phpservermon/phpservermon/stargazers)  
+  Lightweight self-hosted open-source monitoring tool checking API endpoints, websites, and TCP ports with email, SMS, and webhook alerts.
 
-- **[Metabase](https://github.com)**  
-  Open-source business intelligence platform used to build dashboards correlating payroll wages, Git/Jira activity, and qualifying R&D spend ratios.
+- **[Smokeping](https://github.com/oetiker/SmokePing)** [![GitHub stars](https://img.shields.io/github/stars/oetiker/SmokePing?style=social&color=white)](https://github.com/oetiker/SmokePing/stargazers)  
+  Classic open-source network latency and synthetic probing tool measuring packet loss, jitter, DNS, and HTTP response times across distributed probes.
 
-### Additional Strong Open-Source Options
+- **[Statping-ng](https://github.com/statping-ng/statping-ng)** [![GitHub stars](https://img.shields.io/github/stars/statping-ng/statping-ng?style=social&color=white)](https://github.com/statping-ng/statping-ng/stargazers)  
+  Open-source status page and external service monitoring server designed to track REST API response times and broadcast outage alerts.
 
-- **[Grist](https://github.com)** for a modern relational spreadsheet with Python formulas ideal for modeling multi-year QRE base periods and credit calculations.
-- **[Airbyte](https://github.com)** for syncing engineering telemetry (GitHub, GitLab, Jira) alongside payroll and accounting tables into a unified audit warehouse.
-- **[n8n](https://github.com)** for automating quarterly R&D time-allocation survey reminders to engineers and onboarding WOTC screening workflows.
-- **[Outline](https://github.com)** for maintaining contemporaneous R&D project wikis, hypothesis logs, and experimentation notes required for tax audit substantiation.
-- **[Docassemble](https://github.com)** for guided, logic-driven interviews that generate standardized R&D technical narratives and eligibility questionnaires.
+- **[Vigil](https://github.com/valeriansaliou/vigil)** [![GitHub stars](https://img.shields.io/github/stars/valeriansaliou/vigil?style=social&color=white)](https://github.com/valeriansaliou/vigil/stargazers)  
+  Microservices status page and synthetic probe server written in Rust supporting active HTTP/TCP polling, passive push heartbeats, and instant alerts.
 
-**Frameworks for building custom systems**: Combine **Frappe HR** or **Odoo** (payroll wages & contractor ledgers), **Kimai + GitHub/Plane** (contemporaneous R&D time & technical substantiation), **Grist + pypdf** (QRE calculation modeling & tax form population), and **Paperless-ngx + WeasyPrint** (audit defense binder generation) for a complete open-source Tax Credit & Incentive Management stack.
+- **[StepCI](https://github.com/stepci/stepci)** [![GitHub stars](https://img.shields.io/github/stars/stepci/stepci?style=social&color=white)](https://github.com/stepci/stepci/stargazers)  
+  Open-source API quality assurance and synthetic monitoring framework offering YAML-based workflow testing, OpenAPI validation, and performance assertions.
 
-## How to Contribute
+- **[Venom](https://github.com/ovh/venom)** [![GitHub stars](https://img.shields.io/github/stars/ovh/venom?style=social&color=white)](https://github.com/ovh/venom/stargazers)  
+  Declarative open-source integration and synthetic API testing suite by OVHcloud supporting HTTP, gRPC, SQL, Kafka, and SSH assertions via YAML.
+
+- **[Tavern](https://github.com/taverntesting/tavern)** [![GitHub stars](https://img.shields.io/github/stars/taverntesting/tavern?style=social&color=white)](https://github.com/taverntesting/tavern/stargazers)  
+  Pytest-based open-source YAML API testing framework suited for validating REST and MQTT endpoints.
+
+> 💡 **Stack Tip**: Combine **Uptime Kuma** or **Gatus** (continuous HTTP/JSON/SSL uptime checks), **Hurl** or **Grafana k6** (multi-step chained API assertions), **Healthchecks** (cron/heartbeat monitoring), and **Kener** or **OneUptime** (public status pages & incident management) for a complete open-source Synthetic API & Uptime Monitoring stack.
+
+---
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
 4. Submit PR with a short explanation.
+
+⭐ Star the repo if you find it useful!
+
+---
+
+## 💖 Support
+
+Thank you for checking out **Awesome Synthetic API & Uptime Monitoring**! 🙏
+
+If this curated list helped you discover the right monitoring tool or saved you hours of research, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team, SREs, and developer community
+
+You can also support my open-source work by buying me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)** ☕💖.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Synthetic-API-Uptime-Monitoring&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Synthetic-API-Uptime-Monitoring&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Synthetic-API-Uptime-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Synthetic-API-Uptime-Monitoring&type=date&legend=top-left)
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Synthetic API checks running against production endpoints should use dedicated synthetic test accounts, read-only or idempotent test payloads, and proper rate-limit allowlisting to avoid triggering WAF blocks or distorting usage metrics.
