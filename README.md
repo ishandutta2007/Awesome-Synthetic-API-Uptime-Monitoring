@@ -64,84 +64,84 @@ The global synthetic monitoring market is estimated at **$1.5 billion to $4.47 b
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars descending.*
+*Sorted by GitHub_Stars descending.*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Visual workflow automation platform for building multi-step synthetic API health workflows with custom OAuth token refresh, payload parsing, and escalation alerts.
 
-- **[Playwright](https://github.com/microsoft/playwright)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/playwright?style=social&color=white)](https://github.com/microsoft/playwright/stargazers)  
+- **[Playwright](https://github.com/microsoft/playwright)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/playwright?style=social&color=white)](https://github.com/microsoft/playwright/stargazers)  
   Programmable TypeScript/Python/Java/.NET framework with `APIRequestContext` for multi-step synthetic API and browser workflows with tracing and retries.
 
-- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
+- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub_Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   Leading self-hosted, easy-to-use monitoring tool for HTTP(s) APIs, JSON queries, TCP, Ping, DNS, Docker containers, and status pages with 90+ notification integrations.
 
-- **[Bruno](https://github.com/usebruno/bruno)** [![GitHub stars](https://img.shields.io/github/stars/usebruno/bruno?style=social&color=white)](https://github.com/usebruno/bruno/stargazers)  
+- **[Bruno](https://github.com/usebruno/bruno)** [![GitHub_Stars](https://img.shields.io/github/stars/usebruno/bruno?style=social&color=white)](https://github.com/usebruno/bruno/stargazers)  
   Fast, Git-friendly open-source API client and CLI runner (`bru run`) ideal for running version-controlled API health collections in synthetic cron jobs.
 
-- **[Grafana k6](https://github.com/grafana/k6)** [![GitHub stars](https://img.shields.io/github/stars/grafana/k6?style=social&color=white)](https://github.com/grafana/k6/stargazers)  
+- **[Grafana k6](https://github.com/grafana/k6)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/k6?style=social&color=white)](https://github.com/grafana/k6/stargazers)  
   Modern open-source load and synthetic API testing tool using JavaScript/TypeScript to run scheduled multi-step HTTP, GraphQL, WebSocket, and gRPC checks.
 
-- **[Locust](https://github.com/locustio/locust)** [![GitHub stars](https://img.shields.io/github/stars/locustio/locust?style=social&color=white)](https://github.com/locustio/locust/stargazers)  
+- **[Locust](https://github.com/locustio/locust)** [![GitHub_Stars](https://img.shields.io/github/stars/locustio/locust?style=social&color=white)](https://github.com/locustio/locust/stargazers)  
   Scalable Python-based load and synthetic API testing framework allowing developers to define user behavior and API assertions in plain Python code.
 
-- **[Hurl](https://github.com/Orange-OpenSource/hurl)** [![GitHub stars](https://img.shields.io/github/stars/Orange-OpenSource/hurl?style=social&color=white)](https://github.com/Orange-OpenSource/hurl/stargazers)  
+- **[Hurl](https://github.com/Orange-OpenSource/hurl)** [![GitHub_Stars](https://img.shields.io/github/stars/Orange-OpenSource/hurl?style=social&color=white)](https://github.com/Orange-OpenSource/hurl/stargazers)  
   Lightning-fast open-source CLI tool written in Rust that executes chained HTTP requests defined in plain text with rich JSONPath, XPath, and header assertions.
 
-- **[Upptime](https://github.com/upptime/upptime)** [![GitHub stars](https://img.shields.io/github/stars/upptime/upptime?style=social&color=white)](https://github.com/upptime/upptime/stargazers)  
+- **[Upptime](https://github.com/upptime/upptime)** [![GitHub_Stars](https://img.shields.io/github/stars/upptime/upptime?style=social&color=white)](https://github.com/upptime/upptime/stargazers)  
   Zero-server open-source uptime monitor and status page powered entirely by GitHub Actions, Issues, and GitHub Pages for automated API checks.
 
-- **[Cachet](https://github.com/cachethq/cachet)** [![GitHub stars](https://img.shields.io/github/stars/cachethq/cachet?style=social&color=white)](https://github.com/cachethq/cachet/stargazers)  
+- **[Cachet](https://github.com/cachethq/cachet)** [![GitHub_Stars](https://img.shields.io/github/stars/cachethq/cachet?style=social&color=white)](https://github.com/cachethq/cachet/stargazers)  
   Popular open-source status page system with a rich JSON API for automating incident updates and displaying real-time API component health.
 
-- **[Gatus](https://github.com/TwiN/gatus)** [![GitHub stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
+- **[Gatus](https://github.com/TwiN/gatus)** [![GitHub_Stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
   Developer-oriented open-source health dashboard monitoring APIs and services via YAML-defined HTTP, GraphQL, ICMP, TCP, and DNS assertions with built-in alerting.
 
-- **[Keep](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+- **[Keep](https://github.com/keephq/keep)** [![GitHub_Stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
   Open-source AIOps and alert management hub deduplicating and routing synthetic uptime alerts across Slack, PagerDuty, and Opsgenie.
 
-- **[Checkmate](https://github.com/bluewave-labs/Checkmate)** [![GitHub stars](https://img.shields.io/github/stars/bluewave-labs/Checkmate?style=social&color=white)](https://github.com/bluewave-labs/Checkmate/stargazers)  
+- **[Checkmate](https://github.com/bluewave-labs/Checkmate)** [![GitHub_Stars](https://img.shields.io/github/stars/bluewave-labs/Checkmate?style=social&color=white)](https://github.com/bluewave-labs/Checkmate/stargazers)  
   Open-source, self-hosted infrastructure and API uptime monitoring platform featuring a clean real-time UI, SSL tracking, Docker monitoring, and multi-channel alerts.
 
-- **[Healthchecks](https://github.com/healthchecks/healthchecks)** [![GitHub stars](https://img.shields.io/github/stars/healthchecks/healthchecks?style=social&color=white)](https://github.com/healthchecks/healthchecks/stargazers)  
+- **[Healthchecks](https://github.com/healthchecks/healthchecks)** [![GitHub_Stars](https://img.shields.io/github/stars/healthchecks/healthchecks?style=social&color=white)](https://github.com/healthchecks/healthchecks/stargazers)  
   Open-source cron job and background service monitoring platform ("dead man's switch") that alerts immediately when scheduled API workers fail to ping in.
 
-- **[OneUptime](https://github.com/OneUptime/oneuptime)** [![GitHub stars](https://img.shields.io/github/stars/OneUptime/oneuptime?style=social&color=white)](https://github.com/OneUptime/oneuptime/stargazers)  
+- **[OneUptime](https://github.com/OneUptime/oneuptime)** [![GitHub_Stars](https://img.shields.io/github/stars/OneUptime/oneuptime?style=social&color=white)](https://github.com/OneUptime/oneuptime/stargazers)  
   Complete open-source observability and reliability suite combining synthetic API monitors, public status pages, incident management, and on-call rotations.
 
-- **[Newman (Postman CLI Runner)](https://github.com/postmanlabs/newman)** [![GitHub stars](https://img.shields.io/github/stars/postmanlabs/newman?style=social&color=white)](https://github.com/postmanlabs/newman/stargazers)  
+- **[Newman (Postman CLI Runner)](https://github.com/postmanlabs/newman)** [![GitHub_Stars](https://img.shields.io/github/stars/postmanlabs/newman?style=social&color=white)](https://github.com/postmanlabs/newman/stargazers)  
   Open-source command-line collection runner enabling teams to execute scheduled multi-step Postman API test suites as synthetic uptime checks.
 
-- **[Prometheus Blackbox Exporter](https://github.com/prometheus/blackbox_exporter)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white)](https://github.com/prometheus/blackbox_exporter/stargazers)  
+- **[Prometheus Blackbox Exporter](https://github.com/prometheus/blackbox_exporter)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white)](https://github.com/prometheus/blackbox_exporter/stargazers)  
   Official CNCF Prometheus exporter enabling continuous synthetic probing of endpoints over HTTP, HTTPS, DNS, TCP, ICMP, and gRPC for latency and TLS expiry metrics.
 
-- **[Kener](https://github.com/rajnandan1/kener)** [![GitHub stars](https://img.shields.io/github/stars/rajnandan1/kener?style=social&color=white)](https://github.com/rajnandan1/kener/stargazers)  
+- **[Kener](https://github.com/rajnandan1/kener)** [![GitHub_Stars](https://img.shields.io/github/stars/rajnandan1/kener?style=social&color=white)](https://github.com/rajnandan1/kener/stargazers)  
   Modern, lightweight open-source status page and API uptime monitoring system built with SvelteKit and Node.js featuring cron-based checks and incident tracking.
 
-- **[Dredd](https://github.com/apiaryio/dredd)** [![GitHub stars](https://img.shields.io/github/stars/apiaryio/dredd?style=social&color=white)](https://github.com/apiaryio/dredd/stargazers)  
+- **[Dredd](https://github.com/apiaryio/dredd)** [![GitHub_Stars](https://img.shields.io/github/stars/apiaryio/dredd?style=social&color=white)](https://github.com/apiaryio/dredd/stargazers)  
   Continuous open-source API contract testing tool validating live API responses against OpenAPI/Swagger specifications.
 
-- **[cState](https://github.com/cstate/cstate)** [![GitHub stars](https://img.shields.io/github/stars/cstate/cstate?style=social&color=white)](https://github.com/cstate/cstate/stargazers)  
+- **[cState](https://github.com/cstate/cstate)** [![GitHub_Stars](https://img.shields.io/github/stars/cstate/cstate?style=social&color=white)](https://github.com/cstate/cstate/stargazers)  
   Ultra-fast, static open-source status page generator built on Hugo for resilient, dependency-free incident communication during API outages.
 
-- **[phpServerMonitor](https://github.com/phpservermon/phpservermon)** [![GitHub stars](https://img.shields.io/github/stars/phpservermon/phpservermon?style=social&color=white)](https://github.com/phpservermon/phpservermon/stargazers)  
+- **[phpServerMonitor](https://github.com/phpservermon/phpservermon)** [![GitHub_Stars](https://img.shields.io/github/stars/phpservermon/phpservermon?style=social&color=white)](https://github.com/phpservermon/phpservermon/stargazers)  
   Lightweight self-hosted open-source monitoring tool checking API endpoints, websites, and TCP ports with email, SMS, and webhook alerts.
 
-- **[Smokeping](https://github.com/oetiker/SmokePing)** [![GitHub stars](https://img.shields.io/github/stars/oetiker/SmokePing?style=social&color=white)](https://github.com/oetiker/SmokePing/stargazers)  
+- **[Smokeping](https://github.com/oetiker/SmokePing)** [![GitHub_Stars](https://img.shields.io/github/stars/oetiker/SmokePing?style=social&color=white)](https://github.com/oetiker/SmokePing/stargazers)  
   Classic open-source network latency and synthetic probing tool measuring packet loss, jitter, DNS, and HTTP response times across distributed probes.
 
-- **[Statping-ng](https://github.com/statping-ng/statping-ng)** [![GitHub stars](https://img.shields.io/github/stars/statping-ng/statping-ng?style=social&color=white)](https://github.com/statping-ng/statping-ng/stargazers)  
+- **[Statping-ng](https://github.com/statping-ng/statping-ng)** [![GitHub_Stars](https://img.shields.io/github/stars/statping-ng/statping-ng?style=social&color=white)](https://github.com/statping-ng/statping-ng/stargazers)  
   Open-source status page and external service monitoring server designed to track REST API response times and broadcast outage alerts.
 
-- **[Vigil](https://github.com/valeriansaliou/vigil)** [![GitHub stars](https://img.shields.io/github/stars/valeriansaliou/vigil?style=social&color=white)](https://github.com/valeriansaliou/vigil/stargazers)  
+- **[Vigil](https://github.com/valeriansaliou/vigil)** [![GitHub_Stars](https://img.shields.io/github/stars/valeriansaliou/vigil?style=social&color=white)](https://github.com/valeriansaliou/vigil/stargazers)  
   Microservices status page and synthetic probe server written in Rust supporting active HTTP/TCP polling, passive push heartbeats, and instant alerts.
 
-- **[StepCI](https://github.com/stepci/stepci)** [![GitHub stars](https://img.shields.io/github/stars/stepci/stepci?style=social&color=white)](https://github.com/stepci/stepci/stargazers)  
+- **[StepCI](https://github.com/stepci/stepci)** [![GitHub_Stars](https://img.shields.io/github/stars/stepci/stepci?style=social&color=white)](https://github.com/stepci/stepci/stargazers)  
   Open-source API quality assurance and synthetic monitoring framework offering YAML-based workflow testing, OpenAPI validation, and performance assertions.
 
-- **[Venom](https://github.com/ovh/venom)** [![GitHub stars](https://img.shields.io/github/stars/ovh/venom?style=social&color=white)](https://github.com/ovh/venom/stargazers)  
+- **[Venom](https://github.com/ovh/venom)** [![GitHub_Stars](https://img.shields.io/github/stars/ovh/venom?style=social&color=white)](https://github.com/ovh/venom/stargazers)  
   Declarative open-source integration and synthetic API testing suite by OVHcloud supporting HTTP, gRPC, SQL, Kafka, and SSH assertions via YAML.
 
-- **[Tavern](https://github.com/taverntesting/tavern)** [![GitHub stars](https://img.shields.io/github/stars/taverntesting/tavern?style=social&color=white)](https://github.com/taverntesting/tavern/stargazers)  
+- **[Tavern](https://github.com/taverntesting/tavern)** [![GitHub_Stars](https://img.shields.io/github/stars/taverntesting/tavern?style=social&color=white)](https://github.com/taverntesting/tavern/stargazers)  
   Pytest-based open-source YAML API testing framework suited for validating REST and MQTT endpoints.
 
 > 💡 **Stack Tip**: Combine **Uptime Kuma** or **Gatus** (continuous HTTP/JSON/SSL uptime checks), **Hurl** or **Grafana k6** (multi-step chained API assertions), **Healthchecks** (cron/heartbeat monitoring), and **Kener** or **OneUptime** (public status pages & incident management) for a complete open-source Synthetic API & Uptime Monitoring stack.
